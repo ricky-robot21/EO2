@@ -12,3 +12,6 @@
 /logs
 /app/.envrc
 .DS_Store
+
+# Client documents stay local
+/docs/
