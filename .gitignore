@@ -1,0 +1,14 @@
+# Track only custom code, docs and project notes
+/app/public/*
+!/app/public/wp-content/
+/app/public/wp-content/*
+!/app/public/wp-content/plugins/
+/app/public/wp-content/plugins/*
+!/app/public/wp-content/plugins/eo2-core/
+!/app/public/wp-content/themes/
+/app/public/wp-content/themes/*
+!/app/public/wp-content/themes/eo2-divi-child/
+/conf
+/logs
+/app/.envrc
+.DS_Store

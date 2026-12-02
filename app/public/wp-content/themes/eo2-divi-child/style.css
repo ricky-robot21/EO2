@@ -1,0 +1,52 @@
+/*
+ Theme Name:   EO2 Divi Child
+ Description:  Child theme for the EO2 Concepts site, built on Divi 5.
+ Author:       Robot Creative
+ Template:     Divi
+ Version:      1.0.0
+ Text Domain:  eo2-divi-child
+*/
+
+/* Design tokens. Placeholder values until the design is approved. */
+:root {
+	--eo2-color-primary: #0b5c8e;
+	--eo2-color-accent: #2a9d8f;
+	--eo2-color-text: #1f2933;
+	--eo2-color-muted: #616e7c;
+	--eo2-color-bg-soft: #f4f7f9;
+	--eo2-radius: 6px;
+	--eo2-gap: 24px;
+}
+
+/* Product list and detail (structural styles only) */
+.eo2-container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+.eo2-filter { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 32px; padding: 0; list-style: none; }
+.eo2-filter a { padding: 8px 16px; border: 1px solid var(--eo2-color-primary); border-radius: var(--eo2-radius); text-decoration: none; }
+.eo2-filter .is-active a { background: var(--eo2-color-primary); color: #fff; }
+.eo2-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--eo2-gap); }
+.eo2-card { border: 1px solid #e4e7eb; border-radius: var(--eo2-radius); overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+.eo2-card__img img { width: 100%; height: 220px; object-fit: contain; background: var(--eo2-color-bg-soft); display: block; }
+.eo2-card__body { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.eo2-card__title { margin: 0; font-size: 1.2em; }
+.eo2-card__cat { font-size: .85em; color: var(--eo2-color-muted); text-transform: uppercase; letter-spacing: .04em; }
+.eo2-card__more { margin-top: auto; font-weight: 600; }
+.eo2-product { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.eo2-product__gallery img { width: 100%; height: auto; }
+.eo2-product__notice { background: var(--eo2-color-bg-soft); border-left: 4px solid var(--eo2-color-accent); padding: 12px 16px; margin: 0 0 24px; font-size: .95em; }
+.eo2-specs { width: 100%; border-collapse: collapse; margin: 24px 0; }
+.eo2-specs th, .eo2-specs td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e4e7eb; }
+.eo2-specs th { width: 35%; color: var(--eo2-color-muted); font-weight: 600; }
+@media (max-width: 800px) { .eo2-product { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Filter form and tables (structural) */
+.eo2-filterform { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 0 0 32px; }
+.eo2-filterform label { display: flex; flex-direction: column; font-size: .85em; gap: 4px; }
+.eo2-filterform select, .eo2-filterform input[type="search"] { min-width: 180px; padding: 8px; }
+.eo2-table-wrap { overflow-x: auto; }
+.eo2-table { width: 100%; border-collapse: collapse; }
+.eo2-table th, .eo2-table td { text-align: left; padding: 12px; border-bottom: 1px solid #e4e7eb; vertical-align: top; }
+.eo2-table th { color: var(--eo2-color-muted); font-size: .85em; text-transform: uppercase; letter-spacing: .04em; }
+.eo2-table td.eo2-year { white-space: nowrap; font-weight: 600; }
+.eo2-meta { color: var(--eo2-color-muted); font-size: .9em; }
+.eo2-list { list-style: none; margin: 0; padding: 0; }
+.eo2-list li { padding: 16px 0; border-bottom: 1px solid #e4e7eb; }
