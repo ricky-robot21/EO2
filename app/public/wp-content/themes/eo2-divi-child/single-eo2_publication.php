@@ -25,6 +25,7 @@ while ( have_posts() ) : the_post();
 				<a href="<?php echo esc_url( eo2_field( 'external_url' ) ); ?>" target="_blank" rel="noopener">View at source</a>
 			<?php endif; ?>
 		</p>
+		<?php eo2_adjacent_nav( 'Publications' ); ?>
 	</div>
 </main>
 <?php endwhile; get_footer(); ?>

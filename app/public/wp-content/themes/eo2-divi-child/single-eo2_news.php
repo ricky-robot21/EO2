@@ -7,6 +7,7 @@ while ( have_posts() ) : the_post(); ?>
 		<h1><?php the_title(); ?></h1>
 		<div><?php the_content(); ?></div>
 		<?php if ( eo2_field( 'external_url' ) ) : ?><p><a href="<?php echo esc_url( eo2_field( 'external_url' ) ); ?>" target="_blank" rel="noopener">Read at source</a></p><?php endif; ?>
+		<?php eo2_adjacent_nav( 'News' ); ?>
 	</div>
 </main>
 <?php endwhile; get_footer(); ?>

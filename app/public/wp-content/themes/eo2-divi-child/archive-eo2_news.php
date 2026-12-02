@@ -3,6 +3,7 @@ get_header(); ?>
 <main id="main-content">
 	<div class="eo2-container">
 		<h1>Recent News</h1>
+		<?php echo wp_kses_post( eo2_results_count() ); ?>
 		<?php if ( have_posts() ) : ?>
 		<ul class="eo2-list">
 			<?php while ( have_posts() ) : the_post();
@@ -16,6 +17,7 @@ get_header(); ?>
 				</li>
 			<?php endwhile; ?>
 		</ul>
+		<?php eo2_pager(); ?>
 		<?php else : ?><p>No news yet.</p><?php endif; ?>
 	</div>
 </main>

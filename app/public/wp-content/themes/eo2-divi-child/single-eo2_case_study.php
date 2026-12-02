@@ -10,6 +10,7 @@ while ( have_posts() ) : the_post(); $gallery = eo2_field( 'gallery' ); ?>
 		<div><?php the_content(); ?></div>
 		<?php if ( $gallery ) : ?><div class="eo2-grid"><?php foreach ( $gallery as $img ) : ?><img src="<?php echo esc_url( $img['sizes']['medium_large'] ); ?>" alt="<?php echo esc_attr( $img['alt'] ); ?>"><?php endforeach; ?></div><?php endif; ?>
 		<p><?php echo wp_kses_post( eo2_file_link( eo2_field( 'pdf' ), 'Download PDF' ) ); ?></p>
+		<?php eo2_adjacent_nav( 'Case studies' ); ?>
 	</div>
 </main>
 <?php endwhile; get_footer(); ?>
